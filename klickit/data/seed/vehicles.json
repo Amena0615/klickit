@@ -1,0 +1,6 @@
+[
+  { "id": "veh-1", "providerId": "u-transport-1", "type": "car", "name": "Sedan with driver", "seats": 4, "unavailableDates": [] },
+  { "id": "veh-2", "providerId": "u-transport-1", "type": "electric_vehicle", "name": "Electric hatchback", "seats": 4, "unavailableDates": [] },
+  { "id": "veh-3", "providerId": "u-transport-1", "type": "bus", "name": "Intercity coach", "seats": 40, "unavailableDates": [] },
+  { "id": "veh-4", "providerId": "u-transport-1", "type": "train", "name": "Express train, AC class", "seats": 60, "unavailableDates": [] }
+]

@@ -1,0 +1,5 @@
+[
+  { "id": "guide-1", "userId": "u-guide-1", "name": "Hamza Khan", "type": "professional", "city": "Lahore", "ratePerDay": 8000, "languages": ["en", "ur"], "ratings": [5, 4, 5] },
+  { "id": "guide-2", "userId": null, "name": "Ayesha Malik", "type": "local", "city": "Lahore", "ratePerDay": 4000, "languages": ["en", "ur", "pa"], "ratings": [4, 5] },
+  { "id": "guide-3", "userId": null, "name": "Usman Tariq", "type": "professional", "city": "Islamabad", "ratePerDay": 9000, "languages": ["en", "ur", "de"], "ratings": [5] }
+]

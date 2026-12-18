@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klickit — Transport Provider Portal</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-role="transport_provider">
+  <header class="topbar">
+    <h1>Transport Provider Portal</h1>
+    <div class="meta">
+      <span>Today (demo): <strong id="demo-clock"></strong></span>
+      <span id="user-name"></span>
+      <button id="logout" class="secondary">Log out</button>
+    </div>
+  </header>
+
+  <main id="portal-content">
+    <div class="card">
+      <h2>To be built — owner: Alizeh</h2>
+      <ul>
+        <li>FR-R2 Add, edit and remove vehicles and routes</li>
+        <li>FR-R3 See bookings on my vehicles and routes</li>
+        <li>FR-R4 Vehicle availability by date</li>
+      </ul>
+    </div>
+
+    <div class="card" id="demo-controls" hidden></div>
+
+    <div class="card">
+      <h2>Live events</h2>
+      <ul id="event-feed"></ul>
+    </div>
+  </main>
+
+  <script type="module" src="../src/ui/portalShell.js"></script>
+</body>
+</html>

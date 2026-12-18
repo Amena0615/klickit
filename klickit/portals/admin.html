@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klickit — Admin Portal</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-role="admin">
+  <header class="topbar">
+    <h1>Admin Portal</h1>
+    <div class="meta">
+      <span>Today (demo): <strong id="demo-clock"></strong></span>
+      <span id="user-name"></span>
+      <button id="logout" class="secondary">Log out</button>
+    </div>
+  </header>
+
+  <main id="portal-content">
+    <div class="card">
+      <h2>To be built — owner: Fatima</h2>
+      <ul>
+        <li>FR-A2 Approve or reject providers</li>
+        <li>FR-A3 Add, update and expire visa records</li>
+        <li>FR-A4 SIM options and country SIM rules</li>
+        <li>FR-A5 Source link and last-checked date</li>
+        <li>FR-A6 Audit log</li>
+      </ul>
+    </div>
+
+    <div class="card" id="demo-controls" hidden>
+      <h2>Demo controls</h2>
+      <p class="muted">Use these in the video. Every open tab updates.</p>
+      <p>
+        <button id="advance-day">Advance demo clock by 1 day</button>
+        <button id="reset-clock" class="secondary">Reset clock</button>
+        <button id="reset-data" class="secondary">Reset all demo data</button>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Live events</h2>
+      <ul id="event-feed"></ul>
+    </div>
+  </main>
+
+  <script type="module" src="../src/ui/portalShell.js"></script>
+</body>
+</html>

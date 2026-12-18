@@ -1,0 +1,10 @@
+{
+  "app.name": "Klickit",
+  "login.title": "Sign in",
+  "login.email": "Email",
+  "login.password": "Password",
+  "common.logout": "Log out",
+  "common.book": "Book",
+  "common.cancel": "Cancel",
+  "common.save": "Save"
+}

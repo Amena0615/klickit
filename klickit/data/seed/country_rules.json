@@ -1,0 +1,18 @@
+[
+  {
+    "id": "PK",
+    "country": "Pakistan",
+    "currency": "PKR",
+    "emergencyNumbers": { "police": "15", "ambulance": "1122", "fire": "16" },
+    "phoneRegistration": {
+      "required": true,
+      "authority": "PTA",
+      "temporaryDays": 120,
+      "phonesCovered": 1,
+      "roamingExempt": true,
+      "fields": ["passportNumber", "pakistaniMobileNumber", "imei", "email", "arrivalDate", "departureDate"],
+      "sourceUrl": "https://dirbs.pta.gov.pk/",
+      "lastChecked": "2026-12-01"
+    }
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "u-tourist-1",
+    "role": "tourist",
+    "name": "Emma Wilson",
+    "email": "tourist@klickit.pk",
+    "passwordHash": "8fee65e583579d4965a280c82e548a24a1f1d9b62b52ebbfd3a5d868805fd9fa",
+    "status": "approved",
+    "nationality": "United Kingdom",
+    "language": "en",
+    "visaNumber": "PK-2026-0001"
+  },
+  {
+    "id": "u-hotel-1",
+    "role": "hotel_manager",
+    "name": "Bilal Ahmed",
+    "email": "hotel@klickit.pk",
+    "passwordHash": "04385bd25167c038d74aba91dc5aa4bd10db0e1f5772a7cf78cb91912ee90139",
+    "status": "approved"
+  },
+  {
+    "id": "u-hotel-2",
+    "role": "hotel_manager",
+    "name": "Sana Riaz",
+    "email": "pending.hotel@klickit.pk",
+    "passwordHash": "04385bd25167c038d74aba91dc5aa4bd10db0e1f5772a7cf78cb91912ee90139",
+    "status": "pending"
+  },
+  {
+    "id": "u-transport-1",
+    "role": "transport_provider",
+    "name": "Lahore Rides Co.",
+    "email": "transport@klickit.pk",
+    "passwordHash": "1564aaac157126aa656d65ab2c19cebbae8748ead5bf8d9416e1ca16228ee19c",
+    "status": "approved"
+  },
+  {
+    "id": "u-guide-1",
+    "role": "tour_guide",
+    "name": "Hamza Khan",
+    "email": "guide@klickit.pk",
+    "passwordHash": "949ba9938d51692340e44b863584061421be4bfd3cd497af0a58156e5e563890",
+    "status": "approved"
+  },
+  {
+    "id": "u-admin-1",
+    "role": "admin",
+    "name": "Klickit Admin",
+    "email": "admin@klickit.pk",
+    "passwordHash": "5fc81ad3d77a2400b492ad8d1aa471fa92068e77d8158db4064b38231e219fe5",
+    "status": "approved"
+  }
+]

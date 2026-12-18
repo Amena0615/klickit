@@ -1,0 +1,6 @@
+[
+  { "id": "room-1", "hotelId": "hotel-1", "type": "Standard", "pricePerNight": 12000, "capacity": 2, "unavailableDates": [] },
+  { "id": "room-2", "hotelId": "hotel-1", "type": "Deluxe", "pricePerNight": 18000, "capacity": 2, "unavailableDates": [] },
+  { "id": "room-3", "hotelId": "hotel-2", "type": "Single", "pricePerNight": 6000, "capacity": 1, "unavailableDates": [] },
+  { "id": "room-4", "hotelId": "hotel-3", "type": "Standard", "pricePerNight": 14000, "capacity": 2, "unavailableDates": [] }
+]

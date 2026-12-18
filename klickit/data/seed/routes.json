@@ -1,0 +1,6 @@
+[
+  { "id": "route-1", "vehicleId": "veh-1", "from": "Allama Iqbal Airport", "to": "Mall Road", "city": "Lahore", "scope": "local", "price": 2500, "durationMin": 35, "dropOff": "Hotel door" },
+  { "id": "route-2", "vehicleId": "veh-2", "from": "Gulberg", "to": "Badshahi Mosque", "city": "Lahore", "scope": "local", "price": 1500, "durationMin": 30, "dropOff": "Hazuri Bagh gate" },
+  { "id": "route-3", "vehicleId": "veh-3", "from": "Lahore", "to": "Islamabad", "city": "Lahore", "scope": "intercity", "price": 4000, "durationMin": 270, "dropOff": "Faizabad terminal" },
+  { "id": "route-4", "vehicleId": "veh-4", "from": "Lahore", "to": "Rawalpindi", "city": "Lahore", "scope": "intercity", "price": 3500, "durationMin": 300, "dropOff": "Rawalpindi Railway Station" }
+]

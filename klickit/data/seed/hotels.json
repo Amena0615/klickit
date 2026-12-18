@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hotel-1",
+    "managerId": "u-hotel-1",
+    "name": "Mall Road Residency",
+    "city": "Lahore",
+    "address": "Mall Road, Lahore",
+    "distanceToAirportKm": 16,
+    "landmarks": [{ "name": "Lahore Museum", "distanceKm": 1.2 }, { "name": "Badshahi Mosque", "distanceKm": 4.5 }],
+    "cancellationRule": { "type": "free_until_hours", "hours": 48, "feePercent": 50 }
+  },
+  {
+    "id": "hotel-2",
+    "managerId": "u-hotel-1",
+    "name": "Gulberg Budget Inn",
+    "city": "Lahore",
+    "address": "Main Boulevard, Gulberg",
+    "distanceToAirportKm": 11,
+    "landmarks": [{ "name": "Liberty Market", "distanceKm": 0.8 }],
+    "cancellationRule": { "type": "non_refundable" }
+  },
+  {
+    "id": "hotel-3",
+    "managerId": "u-hotel-1",
+    "name": "Margalla View Hotel",
+    "city": "Islamabad",
+    "address": "F-7 Markaz, Islamabad",
+    "distanceToAirportKm": 30,
+    "landmarks": [{ "name": "Faisal Mosque", "distanceKm": 4 }, { "name": "Daman-e-Koh", "distanceKm": 5.5 }],
+    "cancellationRule": { "type": "free_until_hours", "hours": 24, "feePercent": 100 }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "visa-1",
+    "visaNumber": "PK-2026-0001",
+    "holderName": "Emma Wilson",
+    "passportNumber": "GB1234567",
+    "nationality": "United Kingdom",
+    "status": "Verified",
+    "validFrom": "2026-12-01",
+    "validTo": "2027-02-28"
+  },
+  {
+    "id": "visa-2",
+    "visaNumber": "PK-2026-0002",
+    "holderName": "Lucas Meyer",
+    "passportNumber": "DE7654321",
+    "nationality": "Germany",
+    "status": "Verified",
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-31"
+  },
+  {
+    "id": "visa-3",
+    "visaNumber": "PK-2026-0003",
+    "holderName": "Aiko Tanaka",
+    "passportNumber": "JP1122334",
+    "nationality": "Japan",
+    "status": "Expired",
+    "validFrom": "2026-06-01",
+    "validTo": "2026-09-01"
+  }
+]

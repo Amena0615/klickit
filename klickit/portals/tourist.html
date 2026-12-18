@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klickit — Tourist Portal</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-role="tourist">
+  <header class="topbar">
+    <h1>Tourist Portal</h1>
+    <div class="meta">
+      <span>Today (demo): <strong id="demo-clock"></strong></span>
+      <span id="user-name"></span>
+      <button id="logout" class="secondary">Log out</button>
+    </div>
+  </header>
+
+  <main id="portal-content">
+    <div class="card">
+      <h2>To be built</h2>
+      <ul>
+        <li><strong>Fatima:</strong> register, visa check, health profile, text size, emergency card (FR-T1–T5, T16, T17)</li>
+        <li><strong>Amena:</strong> budget, hotels, booking pipeline, itinerary (FR-T6–T8, T18, T21)</li>
+        <li><strong>Alizeh:</strong> transport, guides, discovery (FR-T9–T11, T19)</li>
+        <li><strong>Anam:</strong> language, translation, voice, SIM and PTA (FR-T12–T15, T20, T22)</li>
+      </ul>
+    </div>
+
+    <div class="card" id="demo-controls" hidden></div>
+
+    <div class="card">
+      <h2>Live events</h2>
+      <p class="muted">Actions in other open tabs show up here without a refresh.</p>
+      <ul id="event-feed"></ul>
+    </div>
+  </main>
+
+  <script type="module" src="../src/ui/portalShell.js"></script>
+</body>
+</html>

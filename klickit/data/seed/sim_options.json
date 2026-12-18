@@ -1,0 +1,35 @@
+[
+  {
+    "id": "sim-1",
+    "country": "PK",
+    "kind": "local_prepaid",
+    "operator": "Local operator A (sample)",
+    "price": 1500,
+    "dataGb": 20,
+    "validityDays": 30,
+    "documents": ["Original passport", "Valid visa", "Fingerprint and signature at the operator's franchise"],
+    "whereToGet": "Operator franchise at the airport arrival hall or city centre"
+  },
+  {
+    "id": "sim-2",
+    "country": "PK",
+    "kind": "local_esim",
+    "operator": "Local operator B (sample)",
+    "price": 1800,
+    "dataGb": 25,
+    "validityDays": 30,
+    "documents": ["Original passport", "Valid visa", "Fingerprint and signature at the operator's franchise"],
+    "whereToGet": "Operator franchise; eSIM QR code given after verification"
+  },
+  {
+    "id": "sim-3",
+    "country": "PK",
+    "kind": "travel_esim",
+    "operator": "International travel eSIM (sample)",
+    "price": 4500,
+    "dataGb": 10,
+    "validityDays": 15,
+    "documents": [],
+    "whereToGet": "Bought online before travel; works on roaming"
+  }
+]

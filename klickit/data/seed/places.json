@@ -1,0 +1,11 @@
+[
+  { "id": "place-1", "category": "sight", "city": "Lahore", "name": "Badshahi Mosque", "lat": 31.5882, "lng": 74.3101, "opens": "08:00", "closes": "20:00" },
+  { "id": "place-2", "category": "sight", "city": "Lahore", "name": "Lahore Fort", "lat": 31.5880, "lng": 74.3155, "opens": "08:30", "closes": "17:00" },
+  { "id": "place-3", "category": "sight", "city": "Islamabad", "name": "Faisal Mosque", "lat": 33.7295, "lng": 73.0372, "opens": "07:00", "closes": "22:00" },
+  { "id": "place-4", "category": "food", "city": "Lahore", "name": "Chicken karahi", "restaurant": "Old City Karahi House (sample)", "priceBand": "medium", "allergens": ["dairy"], "lat": 31.5820, "lng": 74.3290 },
+  { "id": "place-5", "category": "food", "city": "Lahore", "name": "Peanut chikki and sweets", "restaurant": "Anarkali Sweets (sample)", "priceBand": "low", "allergens": ["peanuts", "dairy"], "lat": 31.5690, "lng": 74.3140 },
+  { "id": "place-6", "category": "food", "city": "Lahore", "name": "Daal chawal", "restaurant": "Gulberg Dhaba (sample)", "priceBand": "low", "allergens": [], "lat": 31.5160, "lng": 74.3430 },
+  { "id": "place-7", "category": "pharmacy", "city": "Lahore", "name": "24h Pharmacy, Mall Road (sample)", "lat": 31.5600, "lng": 74.3270 },
+  { "id": "place-8", "category": "hospital", "city": "Lahore", "name": "City General Hospital (sample)", "lat": 31.5520, "lng": 74.3360 },
+  { "id": "place-9", "category": "shopping", "city": "Lahore", "name": "Liberty Market", "priceBand": "medium", "lat": 31.5100, "lng": 74.3440 }
+]

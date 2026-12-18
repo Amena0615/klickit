@@ -1,0 +1,10 @@
+{
+  "name": "klickit",
+  "version": "0.1.0",
+  "description": "Klickit - Travel Management System for International Visitors (CS-414 SDA project, frontend only)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
